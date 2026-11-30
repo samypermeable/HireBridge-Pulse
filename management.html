@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Management | HireBridge</title>
+<link rel="stylesheet" href="style.css">
+<script src="script.js" defer></script>
+</head>
+<body>
+<header class="topbar"><a class="brand" href="index.html"><svg class="brand-mark" width="39" height="39" viewBox="0 0 40 40" aria-hidden="true"><rect width="40" height="40" rx="9" fill="#2563eb"/><path d="M8 28V15M32 28V15M8 20Q20 4 32 20M14 28V15M26 28V15M8 28H32" fill="none" stroke="white" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/></svg> HireBridge</a><nav><a href="index.html">Home</a><a href="companies.html">Companies</a><a href="jobs.html">Explore jobs</a><a href="interviews.html">Interviews</a><a href="dashboard.html">Dashboard</a><a href="management.html" class="active" aria-current="page">Management</a></nav><div class="account-actions"><span class="button nav-button">Admin Panel</span></div></header>
+<main><div class="content page-content"><section id="admin">
+<p class="section-label">07 / MANAGEMENT</p>
+<h2>Recruitment Management</h2><p class="muted">Review candidate applications and update selection decisions.</p>
+<div class="panel"><h3>Candidate overview</h3><p id="adminCandidate">No candidate registered yet.</p><div id="adminDetails" hidden><p>Email: <span id="adminEmail"></span></p><p>Degree: <span id="adminDegree"></span></p><p>CGPA: <span id="adminCgpa"></span></p><p>Primary skill: <span id="adminSkill"></span></p><p>Résumé: <span id="adminResumeName">Not provided</span></p><button type="button" id="resumeView" onclick="viewResume()" hidden>View / download résumé</button><p id="resumeMessage" class="message"></p></div></div><div class="panel table-wrap"><table><thead><tr><th>Job</th><th>Status</th><th>Interview slot</th></tr></thead><tbody><tr id="emptyApplications"><td colspan="3">No applications yet.</td></tr>
+<tr id="applicationRow0" hidden><td>Frontend Developer Intern</td><td id="status0">Not applied</td><td id="slot0">—</td></tr>
+<tr id="applicationRow1" hidden><td>Data Analyst Intern</td><td id="status1">Not applied</td><td id="slot1">—</td></tr>
+<tr id="applicationRow2" hidden><td>Web Developer Intern</td><td id="status2">Not applied</td><td id="slot2">—</td></tr>
+<tr id="applicationRow3" hidden><td>UI Developer Intern</td><td id="status3">Not applied</td><td id="slot3">—</td></tr>
+<tr id="applicationRow4" hidden><td>Python Developer Intern</td><td id="status4">Not applied</td><td id="slot4">—</td></tr>
+<tr id="applicationRow5" hidden><td>Frontend Engineer Intern</td><td id="status5">Not applied</td><td id="slot5">—</td></tr>
+<tr id="applicationRow6" hidden><td>Web Design Intern</td><td id="status6">Not applied</td><td id="slot6">—</td></tr>
+<tr id="applicationRow7" hidden><td>Analytics Intern</td><td id="status7">Not applied</td><td id="slot7">—</td></tr>
+</tbody></table></div><h3>Update selection status</h3><form class="panel" onsubmit="updateStatus(); return false;">
+<div class="form-grid"><label>Application<select id="adminJob" required><option value="">Choose a scheduled application</option><option id="adminOption0" value="0" hidden disabled>Frontend Developer Intern</option><option id="adminOption1" value="1" hidden disabled>Data Analyst Intern</option><option id="adminOption2" value="2" hidden disabled>Web Developer Intern</option><option id="adminOption3" value="3" hidden disabled>UI Developer Intern</option><option id="adminOption4" value="4" hidden disabled>Python Developer Intern</option><option id="adminOption5" value="5" hidden disabled>Frontend Engineer Intern</option><option id="adminOption6" value="6" hidden disabled>Web Design Intern</option><option id="adminOption7" value="7" hidden disabled>Analytics Intern</option></select></label><label>Selection status<select id="adminStatus"><option>Selected</option><option>Rejected</option></select></label></div>
+<button id="adminButton" type="submit" disabled>Update status</button><p class="message" id="adminMessage"></p>
+</form>
+</section>
+<div class="page-next"><a class="button next-button" href="index.html">Finish: Home →</a></div>
+</div></main>
+<footer class="site-footer"><div class="footer-inner"><div><a class="brand" href="index.html"><svg class="brand-mark" width="39" height="39" viewBox="0 0 40 40" aria-hidden="true"><rect width="40" height="40" rx="9" fill="#2563eb"/><path d="M8 28V15M32 28V15M8 20Q20 4 32 20M14 28V15M26 28V15M8 28H32" fill="none" stroke="white" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/></svg> HireBridge</a><p>Connecting candidates with career opportunities.</p></div><p class="copyright">© HireBridge</p></div></footer>
+</body>
+</html>

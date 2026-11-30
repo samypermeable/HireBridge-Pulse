@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Interviews | HireBridge</title>
+<link rel="stylesheet" href="style.css">
+<script src="script.js" defer></script>
+</head>
+<body>
+<header class="topbar"><a class="brand" href="index.html"><svg class="brand-mark" width="39" height="39" viewBox="0 0 40 40" aria-hidden="true"><rect width="40" height="40" rx="9" fill="#2563eb"/><path d="M8 28V15M32 28V15M8 20Q20 4 32 20M14 28V15M26 28V15M8 28H32" fill="none" stroke="white" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/></svg> HireBridge</a><nav><a href="index.html">Home</a><a href="companies.html">Companies</a><a href="jobs.html">Explore jobs</a><a href="interviews.html" class="active" aria-current="page">Interviews</a><a href="dashboard.html">Dashboard</a><a href="management.html">Management</a></nav><div class="account-actions"><a class="button nav-button" href="register.html" id="headerName">Register now</a><button type="button" class="sign-out" id="signOutButton" onclick="signOut()" hidden>Sign out</button></div></header>
+<main><div class="content page-content"><section id="interviews">
+<p class="section-label">06 / PLAN YOUR NEXT STEP</p>
+<h2>Interview Schedule</h2><p class="muted">Book a date and a time after applying.</p>
+<form class="panel" onsubmit="bookInterview(); return false;">
+<div class="form-grid"><label>Job<select id="interviewJob" required><option value="">Choose an applied job</option><option id="interviewOption0" value="0" hidden disabled>Frontend Developer Intern</option><option id="interviewOption1" value="1" hidden disabled>Data Analyst Intern</option><option id="interviewOption2" value="2" hidden disabled>Web Developer Intern</option><option id="interviewOption3" value="3" hidden disabled>UI Developer Intern</option><option id="interviewOption4" value="4" hidden disabled>Python Developer Intern</option><option id="interviewOption5" value="5" hidden disabled>Frontend Engineer Intern</option><option id="interviewOption6" value="6" hidden disabled>Web Design Intern</option><option id="interviewOption7" value="7" hidden disabled>Analytics Intern</option></select></label><label>Date<input id="interviewDate" required="" type="date"/></label><label>Time<select id="interviewTime"><option>10:00 AM</option><option>12:00 PM</option><option>3:00 PM</option></select></label></div>
+<button id="bookButton" type="submit" disabled>Book interview</button><p class="message" id="bookingMessage"></p><p id="bookingHint" class="muted">Apply for an eligible job first.</p>
+</form>
+<div class="panel table-wrap"><table><thead><tr><th>Job</th><th>Scheduled date and time</th></tr></thead><tbody><tr id="emptySchedule"><td colspan="2">No interviews booked yet.</td></tr><tr id="scheduleRow0" hidden><td>Frontend Developer Intern</td><td id="schedule0">Not booked</td></tr><tr id="scheduleRow1" hidden><td>Data Analyst Intern</td><td id="schedule1">Not booked</td></tr><tr id="scheduleRow2" hidden><td>Web Developer Intern</td><td id="schedule2">Not booked</td></tr><tr id="scheduleRow3" hidden><td>UI Developer Intern</td><td id="schedule3">Not booked</td></tr><tr id="scheduleRow4" hidden><td>Python Developer Intern</td><td id="schedule4">Not booked</td></tr><tr id="scheduleRow5" hidden><td>Frontend Engineer Intern</td><td id="schedule5">Not booked</td></tr><tr id="scheduleRow6" hidden><td>Web Design Intern</td><td id="schedule6">Not booked</td></tr><tr id="scheduleRow7" hidden><td>Analytics Intern</td><td id="schedule7">Not booked</td></tr></tbody></table></div>
+</section>
+<div class="page-next"><a class="button next-button" href="dashboard.html">Next: Dashboard →</a></div>
+</div></main>
+<footer class="site-footer"><div class="footer-inner"><div><a class="brand" href="index.html"><svg class="brand-mark" width="39" height="39" viewBox="0 0 40 40" aria-hidden="true"><rect width="40" height="40" rx="9" fill="#2563eb"/><path d="M8 28V15M32 28V15M8 20Q20 4 32 20M14 28V15M26 28V15M8 28H32" fill="none" stroke="white" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/></svg> HireBridge</a><p>Connecting candidates with career opportunities.</p></div><p class="copyright">© HireBridge</p></div></footer>
+</body>
+</html>

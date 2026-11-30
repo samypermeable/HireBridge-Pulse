@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Registration | HireBridge</title>
+<link rel="stylesheet" href="style.css">
+<script src="script.js" defer></script>
+</head>
+<body>
+<header class="topbar"><a class="brand" href="index.html"><svg class="brand-mark" width="39" height="39" viewBox="0 0 40 40" aria-hidden="true"><rect width="40" height="40" rx="9" fill="#2563eb"/><path d="M8 28V15M32 28V15M8 20Q20 4 32 20M14 28V15M26 28V15M8 28H32" fill="none" stroke="white" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/></svg> HireBridge</a><nav><a href="index.html">Home</a><a href="companies.html">Companies</a><a href="jobs.html">Explore jobs</a><a href="interviews.html">Interviews</a><a href="dashboard.html">Dashboard</a><a href="management.html">Management</a></nav><div class="account-actions"><a class="button nav-button" href="register.html" id="headerName">Register now</a><button type="button" class="sign-out" id="signOutButton" onclick="signOut()" hidden>Sign out</button></div></header>
+<main><div class="content page-content"><section id="register">
+<p class="section-label">03 / GET STARTED</p>
+<h2>Candidate Registration</h2><p class="muted">Create your profile before applying.</p>
+<form class="panel" onsubmit="registerCandidate(event.submitter.id); return false;">
+<div class="form-grid">
+<label>Full name<input id="candidateName" required=""/></label>
+<label>Email address<input id="email" required="" type="email"/></label>
+<label>Degree<select id="degree"><option>B.Tech</option><option>BCA</option><option>MCA</option></select></label>
+<label>CGPA<input id="cgpa" max="10" min="0" required="" step="0.01" type="number"/></label>
+<label>Primary skill<select id="skill"><option>HTML</option><option>Python</option><option>JavaScript</option></select></label>
+<label>Résumé (PDF, up to 1 MB)<input id="resume" type="file" accept=".pdf,application/pdf"><small id="resumeHint">Optional — attach your résumé for recruiter review.</small></label>
+</div>
+<div class="registration-actions"><button type="submit">Submit</button><button type="submit" id="nextButton" class="next-button">Next &rarr;</button></div><p class="message" id="registerMessage"></p>
+</form>
+</section></div></main>
+<footer class="site-footer"><div class="footer-inner"><div><a class="brand" href="index.html"><svg class="brand-mark" width="39" height="39" viewBox="0 0 40 40" aria-hidden="true"><rect width="40" height="40" rx="9" fill="#2563eb"/><path d="M8 28V15M32 28V15M8 20Q20 4 32 20M14 28V15M26 28V15M8 28H32" fill="none" stroke="white" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/></svg> HireBridge</a><p>Connecting candidates with career opportunities.</p></div><p class="copyright">© HireBridge</p></div></footer>
+</body>
+</html>

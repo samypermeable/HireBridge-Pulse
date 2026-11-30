@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Explore jobs | HireBridge</title>
+<link rel="stylesheet" href="style.css">
+<script src="script.js" defer></script>
+</head>
+<body>
+<header class="topbar"><a class="brand" href="index.html"><svg class="brand-mark" width="39" height="39" viewBox="0 0 40 40" aria-hidden="true"><rect width="40" height="40" rx="9" fill="#2563eb"/><path d="M8 28V15M32 28V15M8 20Q20 4 32 20M14 28V15M26 28V15M8 28H32" fill="none" stroke="white" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/></svg> HireBridge</a><nav><a href="index.html">Home</a><a href="companies.html">Companies</a><a href="jobs.html" class="active" aria-current="page">Explore jobs</a><a href="interviews.html">Interviews</a><a href="dashboard.html">Dashboard</a><a href="management.html">Management</a></nav><div class="account-actions"><a class="button nav-button" href="register.html" id="headerName">Register now</a><button type="button" class="sign-out" id="signOutButton" onclick="signOut()" hidden>Sign out</button></div></header>
+<main><div class="content page-content"><section id="jobs">
+<p class="section-label">02 / FIND YOUR ROLE</p>
+<h2>Find your next role.</h2><p class="muted">Check your eligibility and apply for a suitable role. <a href="register.html">Create a candidate profile first →</a></p>
+<div class="panel job-controls form-grid">
+<label>Search jobs<input id="jobSearch" type="search" placeholder="Job title or company" oninput="sortJobs()"></label>
+<label>Sort by<select id="jobSort" onchange="sortJobs()"><option value="default">Recommended</option><option value="high">Salary: high to low</option><option value="low">Salary: low to high</option><option value="cgpa">Minimum CGPA: low to high</option><option value="name">Company name: A–Z</option></select></label>
+<label>Company<select id="companyFilter" onchange="sortJobs()"><option value="">All companies</option><option>TechNova</option><option>DataNest</option><option>CloudAxis</option><option>PixelWorks</option><option>QuantLeaf</option><option>Nexora</option><option>CodeHarbor</option><option>InsightForge</option></select></label>
+<label>Eligibility<select id="eligibilityFilter" onchange="sortJobs()"><option value="all">All jobs</option><option value="eligible">Eligible jobs only</option></select></label>
+</div><p id="jobCount" class="muted" aria-live="polite"></p><div class="cards" id="jobCards">
+<article class="panel" id="job0"><span class="logo">T</span><h3>Frontend Developer Intern</h3><p>TechNova · Internship</p><p>₹15,000/month · 5 vacancies</p><p>B.Tech · CGPA 7 · HTML</p><button class="secondary" onclick="checkEligibility(0)">Check eligibility</button> <button onclick="apply(0)">Apply</button><p class="message" id="result0"></p></article>
+<article class="panel" id="job1"><span class="logo">D</span><h3>Data Analyst Intern</h3><p>DataNest · Internship</p><p>₹18,000/month · 4 vacancies</p><p>B.Tech · CGPA 7.5 · Python</p><button class="secondary" onclick="checkEligibility(1)">Check eligibility</button> <button onclick="apply(1)">Apply</button><p class="message" id="result1"></p></article>
+<article class="panel" id="job2"><span class="logo">C</span><h3>Web Developer Intern</h3><p>CloudAxis · Internship</p><p>₹16,000/month · 6 vacancies</p><p>BCA · CGPA 6.5 · JavaScript</p><button class="secondary" onclick="checkEligibility(2)">Check eligibility</button> <button onclick="apply(2)">Apply</button><p class="message" id="result2"></p></article>
+<article class="panel" id="job3"><span class="logo">P</span><h3>UI Developer Intern</h3><p>PixelWorks · Internship</p><p>₹17,000/month · 5 vacancies</p><p>B.Tech · CGPA 6.5 · HTML</p><button class="secondary" onclick="checkEligibility(3)">Check eligibility</button> <button onclick="apply(3)">Apply</button><p class="message" id="result3"></p></article>
+<article class="panel" id="job4"><span class="logo">Q</span><h3>Python Developer Intern</h3><p>QuantLeaf · Internship</p><p>₹22,000/month · 4 vacancies</p><p>B.Tech · CGPA 7 · Python</p><button class="secondary" onclick="checkEligibility(4)">Check eligibility</button> <button onclick="apply(4)">Apply</button><p class="message" id="result4"></p></article>
+<article class="panel" id="job5"><span class="logo">N</span><h3>Frontend Engineer Intern</h3><p>Nexora · Internship</p><p>₹20,000/month · 3 vacancies</p><p>B.Tech · CGPA 7 · JavaScript</p><button class="secondary" onclick="checkEligibility(5)">Check eligibility</button> <button onclick="apply(5)">Apply</button><p class="message" id="result5"></p></article>
+<article class="panel" id="job6"><span class="logo">C</span><h3>Web Design Intern</h3><p>CodeHarbor · Internship</p><p>₹12,000/month · 6 vacancies</p><p>BCA · CGPA 6 · HTML</p><button class="secondary" onclick="checkEligibility(6)">Check eligibility</button> <button onclick="apply(6)">Apply</button><p class="message" id="result6"></p></article>
+<article class="panel" id="job7"><span class="logo">I</span><h3>Analytics Intern</h3><p>InsightForge · Internship</p><p>₹24,000/month · 4 vacancies</p><p>MCA · CGPA 7.5 · Python</p><button class="secondary" onclick="checkEligibility(7)">Check eligibility</button> <button onclick="apply(7)">Apply</button><p class="message" id="result7"></p></article>
+</div>
+</section>
+<div class="page-next"><a class="button next-button" href="interviews.html">Next: Interviews →</a></div>
+</div></main>
+<footer class="site-footer"><div class="footer-inner"><div><a class="brand" href="index.html"><svg class="brand-mark" width="39" height="39" viewBox="0 0 40 40" aria-hidden="true"><rect width="40" height="40" rx="9" fill="#2563eb"/><path d="M8 28V15M32 28V15M8 20Q20 4 32 20M14 28V15M26 28V15M8 28H32" fill="none" stroke="white" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/></svg> HireBridge</a><p>Connecting candidates with career opportunities.</p></div><p class="copyright">© HireBridge</p></div></footer>
+</body>
+</html>
